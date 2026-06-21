@@ -1,0 +1,113 @@
+body {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, sans-serif;
+  background-color: #1c1c1c;
+  color: #ddd;
+}
+
+header {
+  background-color: #111;
+  border-bottom: 2px solid #5a3e2b;
+}
+
+header h1 {
+  color: #c9a96e;
+}
+
+.slogan {
+  color: #999;
+  font-size: 14px;
+}
+
+nav a {
+  color: #c9a96e;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  border-bottom: 1px solid #333;
+}
+
+section h2 {
+  color: #c9a96e;
+}
+
+.foto-historia {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border: 1px solid #444;
+}
+
+.pocao-card {
+  background-color: #262626;
+  border: 1px solid #3a3a3a;
+  padding: 15px;
+  height: 100%;
+}
+
+.pocao-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.pocao-card h3 {
+  color: #c9a96e;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.pocao-card p {
+  font-size: 14px;
+  color: #bbb;
+}
+
+.pocao-card .preco {
+  color: #c9a96e;
+  font-weight: bold;
+}
+
+.btn-comprar,
+.btn-cadastrar {
+  background-color: #3d2b1a;
+  color: #c9a96e !important;
+  border: 1px solid #5a3e2b;
+}
+
+.btn-comprar:hover,
+.btn-cadastrar:hover {
+  background-color: #5a3e2b;
+  color: #fff !important;
+}
+
+footer {
+  background-color: #111;
+  border-top: 2px solid #5a3e2b;
+}
+
+.copy {
+  font-size: 12px;
+  color: #666;
+}
+
+/* tabela admin */
+table img {
+  width: 45px;
+  height: 45px;
+  object-fit: cover;
+}
+
+.btn-remover {
+  background-color: #4a1f1f;
+  color: #cc6666;
+  border: 1px solid #663333;
+}
+
+.btn-remover:hover {
+  background-color: #663333;
+  color: #fff;
+}
